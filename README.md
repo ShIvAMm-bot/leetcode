@@ -21,6 +21,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0125-valid-palindrome](https://github.com/ShIvAMm-bot/leetcode/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/ShIvAMm-bot/leetcode/tree/master/0344-reverse-string) |
 | [0349-intersection-of-two-arrays](https://github.com/ShIvAMm-bot/leetcode/tree/master/0349-intersection-of-two-arrays) |
 ## Binary Search
@@ -58,6 +59,7 @@
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/ShIvAMm-bot/leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0125-valid-palindrome](https://github.com/ShIvAMm-bot/leetcode/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/ShIvAMm-bot/leetcode/tree/master/0344-reverse-string) |
 | [0424-longest-repeating-character-replacement](https://github.com/ShIvAMm-bot/leetcode/tree/master/0424-longest-repeating-character-replacement) |
 ## Sliding Window
