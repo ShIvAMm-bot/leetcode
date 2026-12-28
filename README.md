@@ -8,6 +8,7 @@
 | [0048-rotate-image](https://github.com/ShIvAMm-bot/leetcode/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/ShIvAMm-bot/leetcode/tree/master/0054-spiral-matrix) |
 | [0074-search-a-2d-matrix](https://github.com/ShIvAMm-bot/leetcode/tree/master/0074-search-a-2d-matrix) |
+| [0283-move-zeroes](https://github.com/ShIvAMm-bot/leetcode/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/ShIvAMm-bot/leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0496-next-greater-element-i](https://github.com/ShIvAMm-bot/leetcode/tree/master/0496-next-greater-element-i) |
 ## Hash Table
@@ -22,6 +23,7 @@
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/ShIvAMm-bot/leetcode/tree/master/0125-valid-palindrome) |
+| [0283-move-zeroes](https://github.com/ShIvAMm-bot/leetcode/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/ShIvAMm-bot/leetcode/tree/master/0344-reverse-string) |
 | [0349-intersection-of-two-arrays](https://github.com/ShIvAMm-bot/leetcode/tree/master/0349-intersection-of-two-arrays) |
 ## Binary Search
