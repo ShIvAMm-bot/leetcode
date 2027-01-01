@@ -6,6 +6,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/ShIvAMm-bot/leetcode/tree/master/0001-two-sum) |
 | [0048-rotate-image](https://github.com/ShIvAMm-bot/leetcode/tree/master/0048-rotate-image) |
+| [0053-maximum-subarray](https://github.com/ShIvAMm-bot/leetcode/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/ShIvAMm-bot/leetcode/tree/master/0054-spiral-matrix) |
 | [0074-search-a-2d-matrix](https://github.com/ShIvAMm-bot/leetcode/tree/master/0074-search-a-2d-matrix) |
 | [0283-move-zeroes](https://github.com/ShIvAMm-bot/leetcode/tree/master/0283-move-zeroes) |
@@ -69,4 +70,12 @@
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/ShIvAMm-bot/leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0424-longest-repeating-character-replacement](https://github.com/ShIvAMm-bot/leetcode/tree/master/0424-longest-repeating-character-replacement) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/ShIvAMm-bot/leetcode/tree/master/0053-maximum-subarray) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/ShIvAMm-bot/leetcode/tree/master/0053-maximum-subarray) |
 <!---LeetCode Topics End-->
